@@ -1,0 +1,16 @@
+Debug/
+Release/
+build/
+cmake-build-*/
+
+.settings/language.settings.xml
+.metadata/
+
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.list
+*.hex
+*.bin
